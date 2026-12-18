@@ -71,7 +71,8 @@
         "./skills/ponytail/ponytail-debt",
         "./skills/ponytail/ponytail-gain",
         "./skills/ponytail/ponytail-help",
-        "./skills/ponytail/ponytail-review"
+        "./skills/ponytail/ponytail-review",
+        "./skills/ponytail/ponytail-task-to-pr"
       ]
     }
   ]

@@ -2,7 +2,7 @@
   "mattpocock": {
     "repo": "https://github.com/mattpocock/skills",
     "branch": "main",
-    "commit": "5ae481693d13b37d4d2c2c92d0b66d299c93e695",
+    "commit": "dc4eb4d7e5e8c7a6720fb10d7823984ad11b49bf",
     "skills": [
       "engineering/ask-matt",
       "engineering/code-review",
@@ -36,20 +36,21 @@
   "ponytail": {
     "repo": "https://github.com/dietrichgebert/ponytail",
     "branch": "main",
-    "commit": "96608e078b2d5ea607c5c3b8b5a54d1c1fba6846",
+    "commit": "5cc61361772831d090f2f4c37129580d3be692ff",
     "skills": [
       "ponytail",
       "ponytail-audit",
       "ponytail-debt",
       "ponytail-gain",
       "ponytail-help",
-      "ponytail-review"
+      "ponytail-review",
+      "ponytail-task-to-pr"
     ]
   },
   "office": {
     "repo": "https://github.com/anthropics/skills",
     "branch": "main",
-    "commit": "e4bb5d960d87126ff3b3a8af1a104b7db67560ba",
+    "commit": "c82f95bc9d46711013adb11f692bcd915f559ce0",
     "skills": [
       "docx",
       "pdf",
@@ -60,7 +61,7 @@
   "security-audit": {
     "repo": "https://github.com/cloudflare/security-audit-skill",
     "branch": "main",
-    "commit": "c1c8a8c1471069fb0e188eeaff69b8e8db6564a8",
+    "commit": "b76cf16b6b6b9d386f37ca15dbc8b4d292c9a7f6",
     "skills": [
       "security-audit"
     ]
