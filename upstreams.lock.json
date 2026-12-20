@@ -2,7 +2,7 @@
   "mattpocock": {
     "repo": "https://github.com/mattpocock/skills",
     "branch": "main",
-    "commit": "dc4eb4d7e5e8c7a6720fb10d7823984ad11b49bf",
+    "commit": "6634aff3416b6cd9cc6ac825ab68349096ff35eb",
     "skills": [
       "engineering/ask-matt",
       "engineering/code-review",
@@ -61,7 +61,7 @@
   "security-audit": {
     "repo": "https://github.com/cloudflare/security-audit-skill",
     "branch": "main",
-    "commit": "b76cf16b6b6b9d386f37ca15dbc8b4d292c9a7f6",
+    "commit": "ff8913ca900023b4b50b7d0db54fb9c321d7d29f",
     "skills": [
       "security-audit"
     ]
