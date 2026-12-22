@@ -55,7 +55,7 @@ function syncOne(up) {
 
   const tmp = mkdtempSync(join(tmpdir(), `skills-${up.id}-`));
   try {
-    git("clone", "--quiet", "--depth", "1", "--branch", up.branch, up.repo, tmp);
+    git("clone", "-c", "core.autocrlf=false", "--quiet", "--depth", "1", "--branch", up.branch, up.repo, tmp);
     const commit = git("-C", tmp, "rev-parse", "HEAD");
 
     const sources = resolveSkills(up, tmp);
